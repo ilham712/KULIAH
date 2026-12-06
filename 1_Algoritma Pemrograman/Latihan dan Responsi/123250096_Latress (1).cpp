@@ -1,3 +1,4 @@
+// Ini adalah project latihan responsi alpro lanjut
 #include <iostream>
 using namespace std;
 float hitungkembalian(long total, long bayar);
