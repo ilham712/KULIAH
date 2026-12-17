@@ -26,3 +26,54 @@ KULIAH/
     └── Labs/
 
 
+
+🚀 Sorotan Proyek & Praktikum
+Platform Ulasan Game (Praktikum Pemrograman Web) — Aplikasi web ulasan game berbasis PHP Native, MySQL, dan Bootstrap. (Lihat Repo Terpisah)
+
+Sistem Manajemen Bioskop (Praktikum Algoritma Pemrograman Lanjut) — Aplikasi manajemen bioskop berbasis C++.
+
+Topologi Multi-Routing (Jaringan Komputer) — Simulasi konfigurasi jaringan menggunakan Cisco Packet Tracer.
+
+Redesign UI/UX Mobile (Interaksi Manusia dan Komputer) — Prototipe perancangan ulang antarmuka mobile menggunakan Figma.
+
+🛠️ Bahasa & Teknologi
+Bahasa Pemrograman: C++, PHP, SQL, HTML, CSS, JavaScript
+
+Framework & Styling: Bootstrap
+
+Database: MySQL (XAMPP / phpMyAdmin)
+
+Tools: VS Code, Git & GitHub, Cisco Packet Tracer, Figma, Arduino IDE
+
+💻 Cara Menjalankan
+Clone repositori:
+
+Bash
+git clone [https://github.com/ilham712/KULIAH.git](https://github.com/ilham712/KULIAH.git)
+Masuk ke folder mata kuliah/proyek yang diinginkan:
+
+Bash
+cd KULIAH/nama-folder
+Jalankan sesuai jenis proyek:
+
+C++: Compile dengan g++ nama_file.cpp -o output lalu jalankan ./output (atau output.exe di Windows).
+
+PHP/MySQL: Pindahkan folder ke htdocs pada XAMPP, aktifkan Apache & MySQL, impor database di phpMyAdmin, lalu buka melalui http://localhost/nama-folder.
+
+Cisco Packet Tracer: Buka file .pkt menggunakan aplikasi Cisco Packet Tracer.
+
+👤 Tentang Penulis
+Nama: Ilham Cahyo Saputro
+
+Program Studi: S1 Informatika, UPN "Veteran" Yogyakarta
+
+GitHub: @ilham712
+
+LinkedIn: linkedin.com/in/ilhamcahyosaputro07
+
+Email: silhamcahyo@gmail.com
+
+Instagram: @ilhamchyo__
+
+"If you can't do great things, do small things in a great way."
+
