@@ -1,0 +1,92 @@
+/* Mereset margin dan padding bawaan browser agar layout rapi */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #a8d5ba; 
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Desain Navbar */
+.navbar {
+    background-color: #5b9b7a;
+    padding: 15px 25px;
+    color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    gap: 10px; /* Jarak antara icon dan tulisan */
+}
+
+/* Memposisikan Konten agar tepat di tengah layar */
+.content-wrapper {
+    flex: 1; /* Mengisi sisa layar di bawah navbar */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Desain Kotak Putih (Card) */
+.card {
+    background-color: #f8f9fa; /* Warna putih agak abu khas Bootstrap */
+    width: 450px;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.card-title {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+/* Desain List Data */
+.user-data {
+    list-style-type: none; /* Menghilangkan titik (bullet) bawaan ul */
+    margin-bottom: 30px;
+    font-size: 0.95rem;
+    color: #444;
+}
+
+.user-data li {
+    margin-bottom: 12px;
+}
+
+.text-success {
+    color: #198754;
+    font-weight: bold;
+}
+
+/* Desain Tombol */
+.btn-container {
+    display: flex;
+    justify-content: center; /* Memposisikan tombol ke kanan */
+}
+
+.btn {
+    background-color: #5b9b7a;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #4a8264;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learnify - Versi CSS Murni</title>
+    
+    <!-- Hanya melink file CSS buatan sendiri, tanpa Bootstrap -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navbar -->
+    <nav class="navbar">
+        <div class="navbar-brand">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M10 3c0 1.313-.304 2.508-.8 3.4a1.991 1.991 0 0 0-1.484-.38c-.28-.982-.472-2.09-.516-3.287A2.5 2.5 0 0 1 9.803 3zm-7.2.2a2.5 2.5 0 0 1 3.147-.664c.22.428.402.944.52 1.516a2.001 2.001 0 0 0-1.433 1.1A9.155 9.155 0 0 0 2.8 3.2zM2 7a2.5 2.5 0 0 1 2.6-2.5c.983.28 2.09.472 3.287.516a1.99 1.99 0 0 0 .38 1.485c-.89.495-2.086.8-3.399.8H2zm1.2 6.8a2.5 2.5 0 0 1-1.516-3.147c.428-.22.944-.402 1.516-.52a2.001 2.001 0 0 0 1.1 1.433c-.347.882-.676 2.012-.664 3.147zM6 13c0-1.313.304-2.508.8-3.4a1.99 1.99 0 0 0 1.484.38c.28.982.472 2.09.516 3.287A2.5 2.5 0 0 1 6.197 13zm7.2-.2a2.5 2.5 0 0 1-3.147.664c-.22-.428-.402-.944-.52-1.516a2.001 2.001 0 0 0 1.433-1.1c.882.347 2.012.676 3.147.664zM14 9a2.5 2.5 0 0 1-2.6 2.5c-.983-.28-2.09-.472-3.287-.516a1.99 1.99 0 0 0-.38-1.485c.89-.495 2.086-.8 3.399-.8H14zm-1.2-6.8a2.5 2.5 0 0 1 1.516 3.147c-.428.22-.944.402-1.516.52a2.001 2.001 0 0 0-1.1-1.433c.347-.882.676-2.012.664-3.147z"/>
+            </svg>
+            Learnify
+        </div>
+    </nav>
+
+    <!-- Konten Tengah -->
+    <main class="content-wrapper">
+        <div class="card">
+            <h3 class="card-title">Data Pengguna</h3>
+            <ul class="user-data">
+                <li><strong>Nama:</strong> Mahasiswa Pintar</li>
+                <li><strong>Email:</strong> mahasiswa@kampus.ac.id</li>
+                <li><strong>Status:</strong> <span class="text-success">Aktif</span></li>
+            </ul>
+            <div class="btn-container">
+                <button id="btnSimpan" class="btn">Simpan</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Link ke file JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
